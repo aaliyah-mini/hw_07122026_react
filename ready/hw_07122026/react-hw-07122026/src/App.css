@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #202936;
+  background: #f2f4f7;
+}
+
+.container {
+  width: min(1000px, 92%);
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px 12px;
+  border: 1px solid #dce2e8;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.reload-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.reload-button:hover {
+  background: #1d4ed8;
+}
+
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.post-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #dce2e8;
+  border-radius: 12px;
+}
+
+.post-card h3 {
+  margin: 8px 0;
+  text-transform: capitalize;
+}
+
+.post-id {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.post-author {
+  margin-bottom: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.message {
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.error {
+  padding: 16px;
+  color: #9b1c1c;
+  background: #fee2e2;
+  border-radius: 8px;
+}
